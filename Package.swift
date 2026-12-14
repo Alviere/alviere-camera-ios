@@ -12,6 +12,7 @@ let package = Package(
             name: "AlCamera",
             targets: [
                 "MiSnapBarcodeScanner",
+                "Barkoder",
                 "MiSnapFacialCapture",
                 "MiSnap",
                 "MiSnapCore",
@@ -24,38 +25,43 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MiSnapBarcodeScanner",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MiSnapBarcodeScanner.xcframework.zip",
-            checksum: "c8866e20f58fd17a856c27bb7c74b2eca78e924bf9eee691076a51e63c4ca5ec"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MiSnapBarcodeScanner.xcframework.zip",
+            checksum: "a5c48241936e211de5dfe36e542cd712a67acb87e6ff629966a63a0602c1b1da"
+        ),
+        .binaryTarget(
+            name: "Barkoder",
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/Barkoder.xcframework.zip",
+            checksum: "c593794adc15fd3bd97d4a522d8e99a3ee6855514dc08d1744da4813b1ebb138"
         ),
         .binaryTarget(
             name: "MiSnapFacialCapture",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MiSnapFacialCapture.xcframework.zip",
-            checksum: "e41b98461508e3974b9f36ad74dc6250380ac34f28e7c1e93dce88b46fd93050"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MiSnapFacialCapture.xcframework.zip",
+            checksum: "829ee485d4cd5c84e148b69ec44e4428ccb020ced892a75a80edb2c424c7aca6"
         ),
         .binaryTarget(
             name: "MiSnap",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MiSnap.xcframework.zip",
-            checksum: "e912a270625832af16a3029c4d9b3d4d2f2d2dfe023b61321c43b2f0c2b7575f"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MiSnap.xcframework.zip",
+            checksum: "07ee57f6ae56e00e28d30156c7f880a53854b924ff4f206bf5764a5a47c9e7a6"
         ),
         .binaryTarget(
             name: "MiSnapCore",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MiSnapCore.xcframework.zip",
-            checksum: "3d942980f5b2aaf9c61ceb8f4e776088949d70ab63dd402075c53e940cba76ef"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MiSnapCore.xcframework.zip",
+            checksum: "d0bbc87fccf1005606dbf5771a5c9e26cba55a1e271605ef13c6daada6e847ab"
         ),
         .binaryTarget(
             name: "MiSnapCamera",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MiSnapCamera.xcframework.zip",
-            checksum: "9761588190395ccff926c4b0337c69c1a9519b6f08632f0c394fba91a65d0c23"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MiSnapCamera.xcframework.zip",
+            checksum: "6fba11a086874764ccfc97d922775acf463a01d38e52ebcf4dec86d273046448"
         ),
         .binaryTarget(
             name: "MiSnapScience",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MiSnapScience.xcframework.zip",
-            checksum: "19373980b16e3f5d680507a91308e217808466da9e2fc4b1bc3c8678b11be323"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MiSnapScience.xcframework.zip",
+            checksum: "5ee3002462de5334a883e95716ce26e9082e7cc925b1210cce5e075db397f9da"
         ),
         .binaryTarget(
             name: "MobileFlow",
-            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.7.0/MobileFlow.xcframework.zip",
-            checksum: "204b5587d7f58dd5755dcbf7be1f72e8da7545601c1e7dd3153de412515b9114"
+            url: "https://github.com/Alviere/alviere-camera-ios/releases/download/1.8.0/MobileFlow.xcframework.zip",
+            checksum: "f171584623f1b092605d9fbdc8f9a1f387b4025c95cab53bff976c5437aef409"
         )
     ]
 )
